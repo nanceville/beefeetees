@@ -1,5 +1,7 @@
 # BeeFeeTees Website
 
+Public URL: [https://nanceville.github.io/beefeetees/](https://nanceville.github.io/beefeetees/)
+
 ## How to run locally
 
 1. run `npm i` to install packages
