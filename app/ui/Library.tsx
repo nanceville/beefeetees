@@ -1,6 +1,4 @@
 // FileName: Library.js
-
-import React from "react";
 import { LibrarySong } from "./SongLibrary";
 import { SongType } from "./Song";
 
@@ -14,7 +12,7 @@ export function Library({
   songs: SongType[];
   setCurrentSong: Function;
   audioRef: any;
-  isPlaying: SongType;
+  isPlaying: Boolean;
   setSongs: Function;
 }) {
   return (

@@ -16,7 +16,6 @@ export function Player() {
   const [songs, setSongs] = useState(data());
   const [currentSong, setCurrentSong] = useState(songs[0]);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [libraryStatus, setLibraryStatus] = useState(false);
   const audioRef = useRef(null);
   const [songInfo, setSongInfo] = useState({
     currentTime: 0,
@@ -106,8 +105,6 @@ export function Player() {
           ></audio>
         </div>
         <Library
-          libraryStatus={libraryStatus}
-          setLibraryStatus={setLibraryStatus}
           setSongs={setSongs}
           isPlaying={isPlaying}
           audioRef={audioRef}

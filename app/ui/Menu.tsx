@@ -1,6 +1,6 @@
 "use client";
 import websiteData from "./websiteData";
-import { MenuItems, MoblieMenuItems } from "./MenuItems";
+import { MoblieMenuItems } from "./MenuItems";
 import React from "react";
 import { ThemeToggle } from "./ThemeToggle";
 

@@ -13,7 +13,7 @@ export function LibrarySong({
   songs: SongType[];
   setCurrentSong: Function;
   audioRef: any;
-  isPlaying: SongType;
+  isPlaying: Boolean;
   setSongs: Function;
   id: String;
 }) {
