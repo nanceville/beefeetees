@@ -2,6 +2,7 @@
 
 import React from "react";
 import { LibrarySong } from "./SongLibrary";
+import { SongType } from "./Song";
 
 export function Library({
   songs,
@@ -9,8 +10,12 @@ export function Library({
   audioRef,
   isPlaying,
   setSongs,
-  setLibraryStatus,
-  libraryStatus,
+}: {
+  songs: SongType[];
+  setCurrentSong: Function;
+  audioRef: any;
+  isPlaying: SongType;
+  setSongs: Function;
 }) {
   return (
     <div className=" bg-black border">
