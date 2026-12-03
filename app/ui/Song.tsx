@@ -1,8 +1,16 @@
 // FileName: Song.js
 
-import React from "react";
+export type SongType = {
+  id: string;
+  name: string;
+  artist: string;
+  audio: string;
+  cover: string;
+  active: boolean;
+  color: string[];
+};
 
-export function Song({ currentSong }) {
+export function Song({ currentSong }: { currentSong: SongType }) {
   return (
     <div className=" flex flex-col items-center justify-center w-100  bg-black border">
       <img src={currentSong.cover} alt={currentSong.name} />{" "}

@@ -1,6 +1,5 @@
 // FileName: LibrarySong.js
-
-import React from "react";
+import { SongType } from "./Song";
 export function LibrarySong({
   song,
   songs,
@@ -9,11 +8,19 @@ export function LibrarySong({
   isPlaying,
   setSongs,
   id,
+}: {
+  song: SongType;
+  songs: SongType[];
+  setCurrentSong: Function;
+  audioRef: any;
+  isPlaying: SongType;
+  setSongs: Function;
+  id: String;
 }) {
   const songSelectHandler = async () => {
     await setCurrentSong(song);
     //active
-    const newSongs = songs.map((song) => {
+    const newSongs = songs.map((song: SongType) => {
       if (song.id === id) {
         return {
           ...song,

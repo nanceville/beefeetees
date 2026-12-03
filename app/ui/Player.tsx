@@ -3,10 +3,15 @@ import { useRef, useState } from "react";
 import { PlayerSong } from "./PlayerSong";
 import { Song } from "./Song";
 
+export type SongInfo = {
+  animationPercentage: number;
+  currentTime: number;
+  duration: number;
+};
+
 // Importing DATA
 import data from "./data";
 import { Library } from "./Library";
-import { Nav } from "./Navb";
 export function Player() {
   const [songs, setSongs] = useState(data());
   const [currentSong, setCurrentSong] = useState(songs[0]);
@@ -18,7 +23,7 @@ export function Player() {
     duration: 0,
     animationPercentage: 0,
   });
-  const timeUpdateHandler = (e) => {
+  const timeUpdateHandler = (e: any) => {
     const current = e.target.currentTime;
     const duration = e.target.duration;
     //calculating percentage
@@ -37,7 +42,7 @@ export function Player() {
 
     await setCurrentSong(songs[(currentIndex + 1) % songs.length]);
 
-    if (isPlaying) audioRef.current.play();
+    if (isPlaying) (audioRef as any).current.play();
   };
   return (
     <>
@@ -82,7 +87,6 @@ export function Player() {
           <Song currentSong={currentSong} />
 
           <PlayerSong
-            id={songs.id}
             songs={songs}
             songInfo={songInfo}
             setSongInfo={setSongInfo}

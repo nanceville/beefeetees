@@ -7,21 +7,32 @@ import {
   faAngleRight,
   faPause,
 } from "@fortawesome/free-solid-svg-icons";
+import { SongType } from "./Song";
+import { SongInfo } from "./Player";
 export function PlayerSong({
   currentSong,
   isPlaying,
   setIsPlaying,
   audioRef,
-  setSongInfo,
   songInfo,
-  songs,
   setCurrentSong,
-  id,
+  setSongInfo,
   setSongs,
+  songs,
+}: {
+  currentSong: SongType;
+  isPlaying: Boolean;
+  setIsPlaying: Function;
+  audioRef: any;
+  setSongInfo: Function;
+  songInfo: SongInfo;
+  setCurrentSong: Function;
+  setSongs: Function;
+  songs: SongType[];
 }) {
   //useEffect
-  const activeLibraryHandler = (nextPrev) => {
-    const newSongs = songs.map((song) => {
+  const activeLibraryHandler = (nextPrev: { id: string }) => {
+    const newSongs = songs.map((song: SongType) => {
       if (song.id === nextPrev.id) {
         return {
           ...song,
@@ -38,7 +49,7 @@ export function PlayerSong({
     console.log("Hey from useEffect form player JS");
   };
   //Event Handlers
-  const dragHandler = (e) => {
+  const dragHandler = (e: any) => {
     audioRef.current.currentTime = e.target.value;
     setSongInfo({ ...songInfo, currentTime: e.target.value });
   };
@@ -52,10 +63,12 @@ export function PlayerSong({
     }
   };
 
-  const getTime = (time) =>
+  const getTime = (time: number) =>
     Math.floor(time / 60) + ":" + ("0" + Math.floor(time % 60)).slice(-2);
-  const skipTrackHandler = async (direction) => {
-    let currentIndex = songs.findIndex((song) => song.id === currentSong.id);
+  const skipTrackHandler = async (direction: string) => {
+    let currentIndex = songs.findIndex(
+      (song: SongType) => song.id === currentSong.id,
+    );
     if (direction === "skip-forward") {
       await setCurrentSong(songs[(currentIndex + 1) % songs.length]);
       activeLibraryHandler(songs[(currentIndex + 1) % songs.length]);
