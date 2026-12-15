@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Player } from "./ui/Player";
-import { SideMenu } from "./ui/SideMenu";
-import { LibrarySong } from "./ui/SongLibrary";
+import { GuestBook } from "./ui/GuestBook";
 
 export const metadata: Metadata = {
   title: "The BeeFeeTees",
@@ -12,41 +11,22 @@ export default function Home() {
   return (
     <>
       <img src="./images/logo.png" className="w-100" />
-      <div className="flex flex-row">
-        <SideMenu />
-
+      <div className="flex flex-col lg:flex-row">
+        <div className="w-5/10 h-5/10">
+          <img src="./images/profile.jpg" />
+          <p> Lake City's Best Rock band</p>
+        </div>
         <Player />
       </div>
-      <div className="flex flex-col  basis-full">
-        <h1>Comments:</h1>
-        <div className="flex flex-col w-200">
-          <div className="p-3 border">
-            {" "}
-            <p className="mb-3">smooth tunes to listen too!</p>
-            <p className="">Stacy 10:23pm 10/02/1996</p>
-          </div>
-          <div className="p-3 border">
-            {" "}
-            <p className="mb-3">smooth tunes to listen too!</p>
-            <p className="">Stacy 10:23pm 10/02/1996</p>
-          </div>
-          <div className="p-3 border">
-            {" "}
-            <p className="mb-3">smooth tunes to listen too!</p>
-            <p className="">Stacy 10:23pm 10/02/1996</p>
-          </div>
-          <div className="p-3 border">
-            {" "}
-            <p className="mb-3">smooth tunes to listen too!</p>
-            <p className="">Stacy 10:23pm 10/02/1996</p>
-          </div>
-          <div className="p-3 border">
-            {" "}
-            <p className="mb-3">smooth tunes to listen too!</p>
-            <p className="">Stacy 10:23pm 10/02/1996</p>
-          </div>
-        </div>
-      </div>
+      <GuestBook />
+      <script
+        type="text/javascript"
+        src="https://www.freevisitorcounters.com/auth.php?id=3995d8f7f21ac8b3d1495fcb944ad992cfa9711b"
+      ></script>
+      <script
+        type="text/javascript"
+        src="https://www.freevisitorcounters.com/en/home/counter/1739318/t/2"
+      ></script>
     </>
   );
 }

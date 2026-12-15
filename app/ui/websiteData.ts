@@ -15,6 +15,21 @@ export type PageData ={
    subTitles?: Link[]
 }
 
+export type SongType = {
+  id: string;
+  songTitle: string;
+  album: string;
+  audio: string;
+  active: boolean;
+};
+
+export type SongInfo = {
+  animationPercentage: number;
+  currentTime: number;
+  duration: number;
+};
+
+
 const PROD_URL= "https://seattlequeersupport.org"
 
 const websiteData: {pages:PageData[], websiteTitle:string, jsonLD: Graph}= {

@@ -206,7 +206,6 @@ p{
     align-items: center;
 }
 .time-control {
-    width: 50%;
     display: flex;
     align-items: center;
     input {
@@ -223,7 +222,7 @@ p{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem;
+    padding-bottom: 10px;
     width: 30%;
     svg {
         cursor: pointer;

@@ -1,6 +1,6 @@
 // FileName: Library.js
 import { LibrarySong } from "./SongLibrary";
-import { SongType } from "./Song";
+import { SongType } from "./websiteData";
 
 export function Library({
   songs,
@@ -16,9 +16,9 @@ export function Library({
   setSongs: Function;
 }) {
   return (
-    <div className=" bg-black border">
+    <div className=" bg-black border max-h-100 overflow-auto ">
       <h2 style={{ color: "white" }}>All songs</h2>
-      <div className="library-songs w-75">
+      <div className="library-songs w-75  ">
         {songs.map((song) => (
           <div className="pt-5">
             <LibrarySong

@@ -1,13 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
-import { PlayerSong } from "./PlayerSong";
-import { Song } from "./Song";
-
-export type SongInfo = {
-  animationPercentage: number;
-  currentTime: number;
-  duration: number;
-};
+import { MusicControls } from "./MusicControls";
 
 // Importing DATA
 import data from "./data";
@@ -81,11 +74,9 @@ export function Player() {
         </>
       )}
 
-      <div className=" p-3 g flex flex-row gap-10">
+      <div className=" p-3 g flex flex-col gap-5">
         <div>
-          <Song currentSong={currentSong} />
-
-          <PlayerSong
+          <MusicControls
             songs={songs}
             songInfo={songInfo}
             setSongInfo={setSongInfo}

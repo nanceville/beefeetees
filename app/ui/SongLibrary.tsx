@@ -1,5 +1,5 @@
 // FileName: LibrarySong.js
-import { SongType } from "./Song";
+import { SongType } from "./websiteData";
 export function LibrarySong({
   song,
   songs,
@@ -42,10 +42,9 @@ export function LibrarySong({
       onClick={songSelectHandler}
       className={`library-song ${song.active ? "selected" : ""}`}
     >
-      <img src={song.cover} alt={song.name} />
       <div className="song-description">
-        <h3>{song.name}</h3>
-        <h4>{song.artist}</h4>
+        <h3>{song.songTitle}</h3>
+        <h4>{song.album}</h4>
       </div>
     </div>
   );

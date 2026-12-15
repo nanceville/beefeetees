@@ -1,4 +1,4 @@
-// FileName: PlayerSong.js
+// FileName: MusicControls.js
 "use client";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -7,9 +7,8 @@ import {
   faAngleRight,
   faPause,
 } from "@fortawesome/free-solid-svg-icons";
-import { SongType } from "./Song";
-import { SongInfo } from "./Player";
-export function PlayerSong({
+import { SongType, SongInfo } from "./websiteData";
+export function MusicControls({
   currentSong,
   isPlaying,
   setIsPlaying,
@@ -92,11 +91,15 @@ export function PlayerSong({
   };
   return (
     <div className="player bg-black border">
+      <div className=" flex flex-col items-center justify-center w-100  bg-black ">
+        <h2>{currentSong.songTitle}</h2>
+        <h3>{currentSong.album}</h3>
+      </div>
       <div className="time-control">
         <p>{getTime(songInfo.currentTime)}</p>
         <div
           style={{
-            background: `linear-gradient(to right, ${currentSong.color[0]}, ${currentSong.color[1]})`,
+            background: `linear-gradient(to right, red, orange)`,
           }}
           className="track"
         >
@@ -114,21 +117,18 @@ export function PlayerSong({
       <div className="play-control">
         <FontAwesomeIcon
           onClick={() => skipTrackHandler("skip-back")}
-          size="2x"
           className="skip-back"
           icon={faAngleLeft}
         />
         {!isPlaying ? (
           <FontAwesomeIcon
             onClick={playSongHandler}
-            size="2x"
             className="play"
             icon={faPlay}
           />
         ) : (
           <FontAwesomeIcon
             onClick={playSongHandler}
-            size="2x"
             className="pause"
             icon={faPause}
           />
@@ -136,7 +136,6 @@ export function PlayerSong({
 
         <FontAwesomeIcon
           onClick={() => skipTrackHandler("skip-forward")}
-          size="2x"
           className="skip-forward"
           icon={faAngleRight}
         />
