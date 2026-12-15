@@ -47,7 +47,7 @@ export default function Home() {
     <>
       <img src="./images/logo.png" className="md:w-2lx w-xs" />
       <div className="flex flex-col lg:flex-row gap-10 place-content-center">
-        <div className="flex-col items-center  justify-self-center place-content-center">
+        <div className="flex-col place-content-center">
           <img src="./images/profile.jpg" className="md:w-xl w-3xs " />
 
           <h2
@@ -72,7 +72,7 @@ export default function Home() {
         </div>
         <div>
           <h2 className="text-lg">Bongo Cam</h2>
-          <img src="./images/buttslapping.gif" className="md:w-100 w-80" />
+          <img src="./images/buttslapping.gif" className="md:w-xsm w-3xs" />
         </div>
       </div>
       <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fnanceville.github.io%2Fbeefeetees%2F&label=Visitor+Counter&icon=person-arms-up&color=%23000&message=&style=plastic&tz=UTC" />

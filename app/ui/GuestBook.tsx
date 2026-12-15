@@ -1,6 +1,6 @@
 export function GuestBook({}: {}) {
   return (
-    <div className="flex flex-col  basis-full">
+    <div className="flex flex-col ">
       <h3>Guestbook</h3>
       <iframe
         className="border guestbook"
