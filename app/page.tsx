@@ -63,8 +63,8 @@ export default function Home() {
         </div>
       </div>
       <div
-        className="flex flex-col lg:flex-row gap-20  justify-center
-            items-center
+        className="flex flex-col lg:flex-row gap-20
+            items-center lg:items-start
 "
       >
         <div>
