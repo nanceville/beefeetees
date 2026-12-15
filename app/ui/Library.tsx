@@ -16,7 +16,7 @@ export function Library({
   setSongs: Function;
 }) {
   return (
-    <div className=" bg-black border max-h-100 overflow-auto ">
+    <div className=" bg-black border max-h-100 overflow-auto song-library">
       <h2 style={{ color: "white" }}>All songs</h2>
       <div className="library-songs w-75  ">
         {songs.map((song) => (

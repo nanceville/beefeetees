@@ -90,8 +90,8 @@ export function MusicControls({
     transform: `translateX(${songInfo.animationPercentage}%)`,
   };
   return (
-    <div className="player bg-black border">
-      <div className=" flex flex-col items-center justify-center w-100  bg-black ">
+    <div className="player bg-black border music-controller">
+      <div className=" flex flex-col items-center justify-center w-100  ">
         <h2>{currentSong.songTitle}</h2>
         <h3>{currentSong.album}</h3>
       </div>

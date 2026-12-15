@@ -45,10 +45,10 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <img src="./images/logo.png" className="w-100" />
-      <div className="flex flex-col lg:flex-row justify-center items-center">
-        <div className="flex-col lg:flex-row justify-center items-center relative">
-          <img src="./images/profile.jpg" className="md:w-180 w-90" />
+      <img src="./images/logo.png" className="md:w-2lx w-xs" />
+      <div className="flex flex-col lg:flex-row gap-10 place-content-center">
+        <div className="flex-col items-center  justify-self-center place-content-center">
+          <img src="./images/profile.jpg" className="md:w-xl w-3xs " />
 
           <h2
             className="text-lg
@@ -58,19 +58,21 @@ export default function Home() {
           </h2>
           <p>Lake City WA Power Trio - beefeetees@gmail.com</p>
         </div>
-        <Player />
+        <div>
+          <Player />
+        </div>
       </div>
       <div
         className="flex flex-col lg:flex-row gap-20  justify-center
             items-center
 "
       >
-        <div className="relative">
+        <div>
           <GuestBook />
         </div>
-        <div className="relative">
+        <div>
           <h2 className="text-lg">Bongo Cam</h2>
-          <img src="./images/buttslapping.gif" className="w-100 max-w-lvw " />
+          <img src="./images/buttslapping.gif" className="md:w-100 w-80" />
         </div>
       </div>
       <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fnanceville.github.io%2Fbeefeetees%2F&label=Visitor+Counter&icon=person-arms-up&color=%23000&message=&style=plastic&tz=UTC" />

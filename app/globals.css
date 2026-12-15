@@ -16,6 +16,17 @@
 }
 }
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+
 .menu-top{
   display: none;
 }
@@ -70,6 +81,8 @@ form input{
 
 }
 
+
+
  .icon{
   font-size: 30px;
  }
@@ -97,6 +110,7 @@ body{
   text-align: left;
   color:white;
    font-family: monospace;
+   width: 100dvw
 }
 
 legend{
@@ -148,9 +162,7 @@ p{
     display: flex;
     align-items: center;
    
-    img {
-        width: 30%;
-    }
+
     &:hover {
         background: red;
     }
@@ -189,8 +201,27 @@ p{
     opacity: 1;
 }
 @media screen and (max-width: 768px) {
-    .library {
-        width: 100%;
+    .song-library {
+        width: 90%;
+    }
+    .music-controller{
+        width: 90%;
+    }
+    .guestbook{
+    }
+}
+
+@media screen and (max-width: 424px) {
+    .song-library {
+                max-width: 300px;
+
+    }
+    .music-controller{
+                max-width: 300px;
+
+    }
+     .guestbook{
+        width: 300px;
     }
 }
 
