@@ -19,20 +19,17 @@ export default function Home() {
         <Player />
       </div>
       <div
-        className="flex flex-col lg:flex-row gap-20
+        className="flex flex-col lg:flex-row gap-20  justify-center
+            items-center
 "
       >
         <GuestBook />
-        <img src="./images/buttslapping.gif" className="w-100" />
+        <div>
+          <p>Bongo Cam</p>
+          <img src="./images/buttslapping.gif" className="w-100" />
+        </div>
       </div>
-      <script
-        type="text/javascript"
-        src="https://www.freevisitorcounters.com/auth.php?id=3995d8f7f21ac8b3d1495fcb944ad992cfa9711b"
-      ></script>
-      <script
-        type="text/javascript"
-        src="https://www.freevisitorcounters.com/en/home/counter/1739318/t/2"
-      ></script>
+      <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fnanceville.github.io%2Fbeefeetees%2F&label=Visitor+Counter&icon=display&color=%23fff&message=&style=flat&tz=UTC" />
     </>
   );
 }
