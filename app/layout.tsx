@@ -26,11 +26,8 @@ export default function RootLayout({
         <div className="footer">
           <p> Website by Clare Mason</p>
           <div className="flex flex-row">
-            <a className="icon" href="#">
+            <a className="icon" href="https://www.instagram.com/beefeetees/">
               <FaInstagram />
-            </a>
-            <a className="icon" href="#">
-              <FaTiktok />
             </a>
           </div>
         </div>

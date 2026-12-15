@@ -38,42 +38,6 @@ export function Player() {
   };
   return (
     <>
-      {isPlaying ? (
-        <>
-          <img
-            src={"./images/hot.gif"}
-            className="absolute top-175 right-110"
-          />
-
-          <img
-            src={"./images/cats.gif"}
-            className="absolute top-170 left-170"
-          />
-          <img
-            src={"./images/guitar.gif"}
-            className="absolute top-70 left-85"
-          />
-          <img src={"./images/cat.gif"} className="absolute top-10 left-175" />
-        </>
-      ) : (
-        <>
-          <img
-            src={"./images/hot.png"}
-            className="absolute top-175 right-110"
-          />
-
-          <img
-            src={"./images/cats.png"}
-            className="absolute top-170 left-170"
-          />
-          <img
-            src={"./images/guitar.png"}
-            className="absolute top-70 left-85"
-          />
-          <img src={"./images/cat.png"} className="absolute top-10 left-175" />
-        </>
-      )}
-
       <div className=" p-3 g flex flex-col gap-5">
         <div>
           <MusicControls

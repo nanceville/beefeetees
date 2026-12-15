@@ -152,7 +152,7 @@ p{
         width: 30%;
     }
     &:hover {
-        background: rgb(120, 248, 160);
+        background: red;
     }
 }
 .song-description {
@@ -162,25 +162,26 @@ p{
         font-size: 1rem;
     }
     h4 {
-        color: gray;
+        color: white;
         font-size: 0.7rem;
     }
+    
 }
 ::-webkit-scrollbar {
     width: 5px;
 }
 ::-webkit-scrollbar-thumb {
-    background: rgb(255, 183, 183);
+    background: red;
     border-radius: 10px;
 }
 
 ::-webkit-scrollbar-track {
-    background: rgb(221, 221, 221);
+    background: red;
 }
 .selected {
-    background: rgb(255, 230, 255);
+    background: rgb(59, 59, 59);
     h3 {
-        color: #306b26;
+        color: white;
     }
 }
 .active {
