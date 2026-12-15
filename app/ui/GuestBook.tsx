@@ -1,10 +1,11 @@
 export function GuestBook({}: {}) {
   return (
     <div className="flex flex-col  basis-full">
-      <h1>Comments:</h1>
+      <h3>Guestbook</h3>
       <iframe
+        className="border"
         src="https://beefeetees.atabook.org/"
-        width="100%"
+        width="500"
         height="500"
       ></iframe>
     </div>
