@@ -48,7 +48,7 @@ export default function Home() {
       <img src="./images/logo.png" className="md:w-2lx w-xs" />
       <div className="flex flex-col lg:flex-row gap-10 place-content-center">
         <div className="flex-col place-content-center">
-          <img src="./images/profile.jpg" className="md:w-xl w-3xs " />
+          <img src="./images/profile.jpg" className="md:w-xl w-xs " />
 
           <h2
             className="text-lg
