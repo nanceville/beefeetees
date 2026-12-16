@@ -46,7 +46,7 @@ export default function Home() {
   return (
     <>
       <img src="./images/logo.png" className="md:w-2lx w-xs" />
-      <div className="flex flex-col lg:flex-row gap-10 place-content-center">
+      <div className="flex flex-col lg:flex-row lg:gap-10 gap-5 place-content-center">
         <div className="flex-col place-content-center">
           <img src="./images/profile.jpg" className="md:w-xl w-xs " />
 
@@ -63,7 +63,7 @@ export default function Home() {
         </div>
       </div>
       <div
-        className="flex flex-col lg:flex-row gap-20
+        className="flex flex-col lg:flex-row lg:gap-20 gap-5
             items-center lg:items-start
 "
       >
